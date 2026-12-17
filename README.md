@@ -11,6 +11,7 @@ I build practical AI workflows for South African businesses. My focus is helping
 | Project | What it does | See it |
 | --- | --- | --- |
 | **Quote Desk** | Captures a quote request, flags missing information, prepares a draft for staff approval, and tracks follow-up. | [Watch the walkthrough](https://www.linkedin.com/feed/update/urn:li:activity:7536866253546725377/) |
+| **Enquiry Checker** | Checks a fictional print-shop enquiry and drafts only the missing questions for staff review. | [Browse the code and tests](https://github.com/kamogeloshotholo-ai/enquiry-checker) |
 | **Request Rescue** | Surfaces overdue requests and makes the handoff explicit: the original team keeps responsibility until the next team accepts. | Sample-data prototype |
 | **Company Lab** | Gives the founder a private view of reported workflows, decisions, and project status. | Private operations dashboard |
 
